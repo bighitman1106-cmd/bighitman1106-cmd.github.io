@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bighitman1106-cmd.github.io/Enzyme-Max/sitemap.xml
